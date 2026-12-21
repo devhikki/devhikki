@@ -30,5 +30,3 @@ Most of this lives on my own Forgejo and moves here once it's cleaned up for pub
 - every change to a box gets a backup, a rollback and a check — before, not after
 - configs live in git, including the router's
 - "it works" means the check ran and its output is in front of me
-
-[telegram](https://t.me/devhikki) · [hikki.dev](https://hikki.dev)
